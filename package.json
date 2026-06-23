@@ -1,0 +1,27 @@
+{
+  "name": "ez-call-server-ws",
+  "version": "1.0.0",
+  "description": "Serviço para monitoramento do painel de monitoramento do ezcall",
+  "main": "./src/index.js",
+  "scripts": {
+    "dev": "nodemon --expose-gc --use_strict --optimize-for-size --optimize_for_size --unhandled-rejections=strict ./src/index.js",
+    "start": "node --expose-gc --use_strict --optimize-for-size --optimize_for_size --unhandled-rejections=strict ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "asterisk-manager": "^0.2.0",
+    "bull": "^4.16.4",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "moment-timezone": "^0.5.46",
+    "mysql2": "^3.11.3",
+    "node-cron": "^3.0.3",
+    "php-unserialize": "^0.0.1",
+    "redis": "^4.7.0",
+    "sequelize": "^6.37.5",
+    "ws": "^8.18.0"
+  }
+}
